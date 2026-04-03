@@ -10,7 +10,7 @@ type Coordinates = {
 }
 
 const MainContent = () => {
-  const [coordinates, setCoordinates] = useState<Coordinates>({ lat: '', long: '' })
+  const [coordinates, setCoordinates] = useState<Coordinates>({ lat: '41', long: '-71' })
 
   const handleChange = (values: Coordinates) => {
     setCoordinates(values)
